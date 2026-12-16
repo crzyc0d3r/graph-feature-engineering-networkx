@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="885" height="377" viewBox="0 0 885 377" role="img" aria-labelledby="title description">
+  <title id="title">Graph features for a directed social network with NetworkX · Architecture and data flow</title>
+  <desc id="description">Accounts → Directed NetworkX graph. Follower relationships → Directed NetworkX graph. Directed NetworkX graph → Degree Incoming, outgoing and total. Directed NetworkX graph → Shortest paths Betweenness and closeness. Directed NetworkX graph → Neighbor influence Eigenvector centrality.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-graph" class="glyph"><path d="m12 13 13 11-14 12m14-12 11-15M25 24l12 11"/><circle cx="10" cy="11" r="6"/><circle cx="25" cy="24" r="6"/><circle cx="38" cy="8" r="5"/><circle cx="9" cy="38" r="5"/><circle cx="39" cy="37" r="6"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+  </defs>
+  <rect x="1" y="1" width="883" height="375" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M343.7,68.3 C355.47,79.27 368.72,91.63 381.14,103.22" class="edge-bg"/><path d="M343.7,68.3 C355.47,79.27 368.72,91.63 381.14,103.22" class="edge"/><polygon class="arrow" points="383.37,100.37 388.44,110.03 378.45,105.64"/></g>
+    <g class="gray"><path d="M511,68.3 C499.13,79.27 485.76,91.63 473.24,103.22" class="edge-bg"/><path d="M511,68.3 C499.13,79.27 485.76,91.63 473.24,103.22" class="edge"/><polygon class="arrow" points="475.88,105.69 465.87,110.04 470.98,100.4"/></g>
+    <g class="gray"><path d="M352.01,181.39 C325.6,193.16 295.17,206.71 265.86,219.77" class="edge-bg"/><path d="M352.01,181.39 C325.6,193.16 295.17,206.71 265.86,219.77" class="edge"/><polygon class="arrow" points="267.4,223.03 256.53,223.92 264.47,216.44"/></g>
+    <g class="gray"><path d="M427,181.23 C427,190.59 427,201.09 427,211.58" class="edge-bg"/><path d="M427,181.23 C427,190.59 427,201.09 427,211.58" class="edge"/><polygon class="arrow" points="430.6,211.53 427,221.83 423.39,211.53"/></g>
+    <g class="gray"><path d="M499.08,181.39 C532.01,196.65 571.42,214.91 606.58,231.2" class="edge-bg"/><path d="M499.08,181.39 C532.01,196.65 571.42,214.91 606.58,231.2" class="edge"/><polygon class="arrow" points="607.92,227.85 615.75,235.45 604.89,234.39"/></g>
+    <g class="ink"><rect class="node" x="230" y="-0.01" width="156" height="68" rx="14"/><circle class="well" cx="261" cy="33.99" r="20"/><use xlink:href="#i-doc" transform="translate(247.8,20.79) scale(.55)"/><text x="329" y="39.99" class="main">Accounts</text></g>
+    <g class="blue"><rect class="node" x="278" y="112.99" width="298" height="68" rx="14"/><circle class="well" cx="309" cy="146.99" r="20"/><use xlink:href="#i-graph" transform="translate(295.8,133.79) scale(.55)"/><text x="448" y="152.99" class="main">Directed NetworkX graph</text></g>
+    <g class="ink"><rect class="node" x="413.5" y="-0.01" width="267" height="68" rx="14"/><circle class="well" cx="444.5" cy="33.99" r="20"/><use xlink:href="#i-doc" transform="translate(431.3,20.79) scale(.55)"/><text x="568" y="39.99" class="main">Follower relationships</text></g>
+    <g class="green"><rect class="node" x="0" y="225.99" width="286" height="99" rx="14"/><circle class="well" cx="31" cy="275.49" r="20"/><use xlink:href="#i-check" transform="translate(17.8,262.29) scale(.55)"/><text x="164" y="258.49" class="main">Degree</text><text x="164" y="281.49" class="sub">Incoming, outgoing and</text><text x="164" y="304.49" class="sub">total</text></g>
+    <g class="green"><rect class="node" x="313.5" y="225.99" width="227" height="99" rx="14"/><circle class="well" cx="344.5" cy="275.49" r="20"/><use xlink:href="#i-check" transform="translate(331.3,262.29) scale(.55)"/><text x="448" y="258.49" class="main">Shortest paths</text><text x="448" y="281.49" class="sub">Betweenness and</text><text x="448" y="304.49" class="sub">closeness</text></g>
+    <g class="green"><rect class="node" x="567.5" y="237.49" width="265" height="76" rx="14"/><circle class="well" cx="598.5" cy="275.49" r="20"/><use xlink:href="#i-grid" transform="translate(585.3,262.29) scale(.55)"/><text x="721" y="269.99" class="main">Neighbor influence</text><text x="721" y="292.99" class="sub">Eigenvector centrality</text></g>
+  </g>
+</svg>
