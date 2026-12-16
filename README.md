@@ -1,13 +1,20 @@
-# Graph Feature Engineering Techniques (NetworkX)
+# Graph features for a directed social network with NetworkX
 
-Like images, text, and tabular data, graph datasets have features that can be engineered to boost model performance. This project builds a dummy social graph (`accounts` + `followers` tables converted to a directed `networkx` graph) and computes six must-know features per node:
+[graph_features.py](graph_features.py) builds a directed NetworkX graph
+from two synthetic tables, `accounts` and `followers`. Every edge points
+from a follower to the account they follow. The script adds six columns
+to the eight account records.
 
-1. **In-degree** — incoming edges (followers); high values suggest influence.
-2. **Out-degree** — outgoing edges (followings); high values suggest an active user.
-3. **Total degree** — sum of both.
-4. **Betweenness centrality** — how often a node lies on shortest paths between others (bridge nodes).
-5. **Closeness centrality** — reciprocal of summed shortest-path distances to all other nodes (efficient information spreaders).
-6. **Eigenvector centrality** — influence amplified by being connected to other influential nodes.
+| Feature | Interpretation |
+| --- | --- |
+| In-degree | Number of followers |
+| Out-degree | Number of accounts followed |
+| Total degree | In-degree plus out-degree |
+| Betweenness centrality | Share of shortest paths between other accounts that pass through this account |
+| Closeness centrality | Inverse average distance from accounts that can reach this one, adjusted for reachability |
+| Eigenvector centrality | A higher score for accounts followed by other high-scoring accounts |
+
+![Graph features for a directed social network with NetworkX · Architecture and data flow](docs/architecture.svg)
 
 ## Run
 
